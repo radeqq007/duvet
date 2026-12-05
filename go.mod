@@ -4,7 +4,7 @@ go 1.25.6
 
 require (
 	charm.land/lipgloss/v2 v2.0.6
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/x/ansi v0.11.9
 	github.com/muesli/reflow v0.3.0
 	github.com/muesli/termenv v0.16.0
